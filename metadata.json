@@ -1,0 +1,6 @@
+{
+  "name": "Royale RPS",
+  "description": "Premium offline Rock Paper Scissors Android game featuring Quick Match, Best of 5, Tournament, Practice modes, animated mascot Rocky, custom synthesized audio effects, achievements, and statistics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
